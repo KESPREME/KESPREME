@@ -26,12 +26,12 @@
 
 ---
 
-### 🎯 Goals for 2025
+### 🎯 Goals for 2026
 
 - Build and publish my own production-ready apps  
 - Contribute to meaningful open-source projects  
 - Improve my DSA and problem-solving consistency  
-- Start writing dev blogs or tutorials to help others learn  
+  
 
 ---
 
