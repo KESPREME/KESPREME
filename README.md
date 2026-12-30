@@ -68,24 +68,8 @@
 ### Links
 
 <p align="center">
-<a href="https://nipungupta.me"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/link-portfolio-light.svg">
-  <img src="./assets/link-portfolio-dark.svg" alt="portfolio: nipungupta.me" width="196">
-</picture></a>
-<a href="https://currentslab.app"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-currents-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/link-currents-light.svg">
-  <img src="./assets/link-currents-dark.svg" alt="currents: currentslab.app" width="196">
-</picture></a>
-<a href="https://www.linkedin.com/in/nipun-gupta-198b90175/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg">
-  <img src="./assets/link-linkedin-dark.svg" alt="linkedin: LinkedIn" width="196">
-</picture></a>
-<a href="https://x.com/nipungupta4555"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-x-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/link-x-light.svg">
-  <img src="./assets/link-x-dark.svg" alt="x: @nipungupta4555" width="196">
-</picture></a>
+<a href="https://nipungupta.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-portfolio-light.svg"><img src="./assets/link-portfolio-dark.svg" alt="portfolio: nipungupta.me" width="196"></picture></a>
+<a href="https://currentslab.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-currents-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-currents-light.svg"><img src="./assets/link-currents-dark.svg" alt="currents: currentslab.app" width="196"></picture></a>
+<a href="https://www.linkedin.com/in/nipun-gupta-198b90175/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg"><img src="./assets/link-linkedin-dark.svg" alt="linkedin: LinkedIn" width="196"></picture></a>
+<a href="https://x.com/nipungupta4555"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-x-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-x-light.svg"><img src="./assets/link-x-dark.svg" alt="x: @nipungupta4555" width="196"></picture></a>
 </p>

@@ -545,6 +545,15 @@ def picture(name, alt, width="100%"):
             f'</picture>')
 
 
+def picture_inline(name, alt, width="100%"):
+    # Keep linked badges on one line so GitHub does not underline whitespace inside <a>.
+    return (f'<picture>'
+            f'<source media="(prefers-color-scheme: dark)" srcset="./assets/{name}-dark.svg">'
+            f'<source media="(prefers-color-scheme: light)" srcset="./assets/{name}-light.svg">'
+            f'<img src="./assets/{name}-dark.svg" alt="{esc(alt)}" width="{width}">'
+            f'</picture>')
+
+
 def readme():
     b = [picture("header", "Nipun Gupta, GitHub profile header"), "",
          picture("tier-title", "my project tier list"), ""]
@@ -563,7 +572,7 @@ def readme():
           "### Links", "",
           '<p align="center">']
     for slug, label, href, kind in LINKS:
-        b.append(f'<a href="{href}">{picture(f"link-{slug}", f"{slug}: {label}", width=str(BADGE_W))}</a>')
+        b.append(f'<a href="{href}">{picture_inline(f"link-{slug}", f"{slug}: {label}", width=str(BADGE_W))}</a>')
     b += ["</p>", ""]
     return "\n".join(b)
 
