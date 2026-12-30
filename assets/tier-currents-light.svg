@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="84" viewBox="0 0 880 84" role="img" aria-labelledby="t d">
+<title id="t">Currents: Browser GPU shader studio for photos and video, 96 real-time effects</title>
+<desc id="d">Tier S project.</desc>
+
+<rect x="0.5" y="0.5" width="879" height="75" rx="10" fill="#fbfcfd" stroke="#d0d7de"/>
+<defs><clipPath id="rc"><rect x="0.5" y="0.5" width="879" height="75" rx="10"/></clipPath></defs>
+<g clip-path="url(#rc)"><rect x="0" y="0" width="92" height="76" fill="#ffebe9"/><rect x="0" y="0" width="5" height="76" fill="#cf222e"/></g>
+<line x1="92" y1="0" x2="92" y2="76" stroke="#d0d7de"/>
+<text x="48.0" y="51.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="36" fill="#cf222e" font-weight="800" text-anchor="middle" xml:space="preserve">S</text>
+<text x="116" y="33.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#1f2328" font-weight="700" xml:space="preserve">Currents</text>
+<text x="116" y="56.0" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="13" fill="#59636e" xml:space="preserve">Browser GPU shader studio for photos and video, 96 real-time effects</text>
+<text x="856" y="34.0" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="12.5" fill="#6639ba" text-anchor="end" xml:space="preserve">currentslab.app</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="62" viewBox="0 0 196 62" role="img" aria-labelledby="t d">
+<title id="t">linkedin: LinkedIn</title>
+<desc id="d">Link to https://www.linkedin.com/in/nipun-gupta-198b90175/</desc>
+
+<rect x="0.5" y="0.5" width="195" height="61" rx="12" fill="#fbfcfd" stroke="#d0d7de"/>
+<rect x="12" y="14" width="36" height="36" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="30" y="37.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#6639ba" font-weight="800" text-anchor="middle" xml:space="preserve">in</text>
+<text x="60" y="27" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="11" fill="#6e7781" xml:space="preserve">linkedin</text>
+<text x="60" y="46" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="14" fill="#1f2328" font-weight="600" xml:space="preserve">LinkedIn</text>
+</svg>

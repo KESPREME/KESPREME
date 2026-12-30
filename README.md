@@ -1,100 +1,91 @@
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Animated Coding GIF" width="600"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img src="./assets/header-dark.svg" alt="Nipun Gupta, GitHub profile header" width="100%">
+</picture>
 
-<h1 align="center">Hi there 👋, I'm Nipun Gupta</h1>
-<h3 align="center">Passionate Developer | Code. Build. Repeat.</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tier-title-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tier-title-light.svg">
+  <img src="./assets/tier-title-dark.svg" alt="my project tier list" width="100%">
+</picture>
 
----
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=KESPREME&label=Profile%20views&color=0e75b6&style=flat" alt="KESPREME" />
-</p>
-
-<p align="left">
-  <a href="#"><img src="https://github-profile-trophy.vercel.app/?username=KESPREME&theme=darkhub" alt="KESPREME" /></a>
-</p>
-
----
-
-### 👨‍💻 About Me
-
-- I'm a tech enthusiast diving deep into full-stack and cross-platform app development.  
-- I love working with Java, Python, C++, Flutter, and Kotlin.  
-- Whether it’s building mobile apps or solving coding challenges, I enjoy writing clean and efficient code.  
-- I believe in learning by building and collaborating in open-source.  
-
----
-
-### 🎯 Goals for 2026
-
-- Build and publish my own production-ready apps  
-- Contribute to meaningful open-source projects  
-- Improve my DSA and problem-solving consistency  
-  
-
----
-
-### 🔗 Connect with me  
-<p align="left">
-  <a href="https://github.com/KESPREME" target="_blank"><img src="https://img.icons8.com/ios-glyphs/30/000000/github.png" /></a>
-  <a href="https://www.linkedin.com/in/nipun-gupta-198b90175" target="_blank"><img src="https://img.icons8.com/color/48/linkedin.png" /></a>
-</p>
-
----
-
-### 🛠️ Languages and Tools
-
-<p align="left">
-  <img src="https://img.icons8.com/color/48/java-coffee-cup-logo--v1.png"/>
-  <img src="https://img.icons8.com/color/48/c-plus-plus-logo.png"/>
-  <img src="https://img.icons8.com/color/48/c-programming.png"/>
-  <img src="https://img.icons8.com/color/48/python--v1.png"/>
-  <img src="https://img.icons8.com/color/48/flutter.png"/>
-  <img src="https://img.icons8.com/color/48/kotlin.png"/>
-  <img src="https://img.icons8.com/color/48/javascript--v1.png"/>
-  <img src="https://img.icons8.com/color/48/html-5--v1.png"/>
-  <img src="https://img.icons8.com/color/48/css3.png"/>
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<img align="left" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KESPREME&langs_count=8&theme=tokyonight" alt="KESPREME" />
-
-<p>&nbsp;<img align="center" height="180em" src="https://github-readme-stats.vercel.app/api?username=KESPREME&show_icons=true&locale=en&theme=tokyonight" alt="KESPREME" /></p>
-
-<p><img align="center" height="180em" src="https://streak-stats.demolab.com?user=KESPREME&theme=tokyonight" alt="KESPREME" /></p>
-
----
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<h3 align="center">Statistics</h3>
-<div align="center">
-  <a href="https://github.com/KESPREME">
-    <img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=KESPREME&theme=github_dark" height="180em" />
-    <img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KESPREME&theme=github_dark" height="180em" />
-    <img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KESPREME&theme=github_dark" height="180em" />
-    <img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=KESPREME&theme=github_dark" height="180em" />
-    <img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KESPREME&theme=github_dark" height="180em" />
-  </a>
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<h2 align="left">⚡Activity Graph:</h2>
-<img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=KESPREME&theme=github-compact"/>
-
----
-
-### 📌 Pinned Project
-
-<a href="https://github.com/KESPREME/music_streaming_app">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=KESPREME&repo=music_streaming_app&theme=tokyonight" />
+<a href="https://currentslab.app">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tier-currents-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tier-currents-light.svg">
+  <img src="./assets/tier-currents-dark.svg" alt="Currents: Browser GPU shader studio for photos and video, 96 real-time effects" width="100%">
+</picture>
 </a>
+<br>
+<a href="https://github.com/KESPREME/MineMusic">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tier-minemusic-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tier-minemusic-light.svg">
+  <img src="./assets/tier-minemusic-dark.svg" alt="Mine Music: Open-source Flutter music streaming app for Android" width="100%">
+</picture>
+</a>
+<br>
+<a href="https://github.com/KESPREME/lineageguard">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tier-lineageguard-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tier-lineageguard-light.svg">
+  <img src="./assets/tier-lineageguard-dark.svg" alt="LineageGuard: Research on predicting tuberculosis drug resistance from variant data" width="100%">
+</picture>
+</a>
+<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tier-alertfront-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tier-alertfront-light.svg">
+  <img src="./assets/tier-alertfront-dark.svg" alt="AlertFront: Community hazard reporting map, 8th place of 200+ teams" width="100%">
+</picture>
+<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tier-quantdesk-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tier-quantdesk-light.svg">
+  <img src="./assets/tier-quantdesk-dark.svg" alt="Quant trading desk: Paper-trading research desk" width="100%">
+</picture>
+<br>
 
----
+### Contributions
 
-*Thanks for stopping by! Feel free to connect, collaborate, or just say hi.*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-light.svg">
+  <img src="./assets/contrib-dark.svg" alt="Contributions in the last year, calendar and isometric weekly equalizer" width="100%">
+</picture>
+
+<sub>Public contributions only. Refreshed daily by a GitHub Action in this repo.</sub>
+
+### Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <img src="./assets/stack-dark.svg" alt="Languages and stack" width="100%">
+</picture>
+
+### Links
+
+<p align="center">
+<a href="https://nipungupta.me"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/link-portfolio-light.svg">
+  <img src="./assets/link-portfolio-dark.svg" alt="portfolio: nipungupta.me" width="196">
+</picture></a>
+<a href="https://currentslab.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-currents-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/link-currents-light.svg">
+  <img src="./assets/link-currents-dark.svg" alt="currents: currentslab.app" width="196">
+</picture></a>
+<a href="https://www.linkedin.com/in/nipun-gupta-198b90175/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg">
+  <img src="./assets/link-linkedin-dark.svg" alt="linkedin: LinkedIn" width="196">
+</picture></a>
+<a href="https://x.com/nipungupta4555"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-x-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/link-x-light.svg">
+  <img src="./assets/link-x-dark.svg" alt="x: @nipungupta4555" width="196">
+</picture></a>
+</p>

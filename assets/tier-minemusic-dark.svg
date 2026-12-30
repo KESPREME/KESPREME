@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="84" viewBox="0 0 880 84" role="img" aria-labelledby="t d">
+<title id="t">Mine Music: Open-source Flutter music streaming app for Android</title>
+<desc id="d">Tier A project.</desc>
+
+<rect x="0.5" y="0.5" width="879" height="75" rx="10" fill="#11161d" stroke="#30363d"/>
+<defs><clipPath id="rc"><rect x="0.5" y="0.5" width="879" height="75" rx="10"/></clipPath></defs>
+<g clip-path="url(#rc)"><rect x="0" y="0" width="92" height="76" fill="#3a2608"/><rect x="0" y="0" width="5" height="76" fill="#f2a33a"/></g>
+<line x1="92" y1="0" x2="92" y2="76" stroke="#30363d"/>
+<text x="48.0" y="51.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="36" fill="#f2a33a" font-weight="800" text-anchor="middle" xml:space="preserve">A</text>
+<text x="116" y="33.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="700" xml:space="preserve">Mine Music</text>
+<text x="116" y="56.0" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="13" fill="#8b949e" xml:space="preserve">Open-source Flutter music streaming app for Android</text>
+<text x="856" y="34.0" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="12.5" fill="#d2a8ff" text-anchor="end" xml:space="preserve">github.com/KESPREME/MineMusic</text>
+</svg>
