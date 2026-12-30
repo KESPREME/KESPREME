@@ -2,13 +2,14 @@
 """Generate the KESPREME GitHub profile README assets from public GitHub data.
 
 Outputs (assets/):
-  header-{dark,light}.svg          terminal header: halftone portrait of the avatar + neofetch panel
-  tier-title-{dark,light}.svg      "my project tier list" heading strip
-  tier-<project>-{dark,light}.svg  one clickable row per project
-  contrib-{dark,light}.svg         calendar + isometric weekly equalizer (animated)
-  stack-{dark,light}.svg           language breakdown bar + stack chips
-  link-<name>-{dark,light}.svg     one clickable badge per link
-  stats.json                       numbers used, with fetch time
+  header-{dark,light}.svg            terminal header: halftone portrait of the avatar + neofetch panel
+  project-currents-{dark,light}.svg  featured Currents card
+  project-<name>-{dark,light}.svg    half-width cards for the other projects
+  contrib-{dark,light}.svg           calendar + isometric weekly equalizer (animated)
+  stack-{dark,light}.svg             language breakdown bar + stack chips
+  link-<name>-{dark,light}.svg       one clickable badge per link
+  currents-frame.jpg                 compressed Currents launch-film still used by the featured card
+  stats.json                         numbers used, with fetch time
 
 Public data sources:
   https://api.github.com/users/KESPREME
@@ -21,7 +22,9 @@ to avoid the unauthenticated rate limit). Stats stay limited to public data.
 
 Usage: python3 generate.py [--offline]   (--offline reuses data/ from the last fetch)
 """
+import base64
 import datetime as dt
+import glob
 import html
 import json
 import math
@@ -51,8 +54,8 @@ THEMES = {
         levels=["#161b22", "#3b2a63", "#5a3d99", "#8957e5", "#d2a8ff"],
         iso_top="#d2a8ff", iso_left="#8957e5", iso_right="#5a3d99",
         grid="#21262d", chip="#161b22",
-        tier={"S": ("#ff7b72", "#3d1418"), "A": ("#f2a33a", "#3a2608"), "B": ("#e3c341", "#332b06"), "-": ("#8b949e", "#21262d")},
         lang=["#a371f7", "#58a6ff", "#3fb950", "#f2a33a", "#8b949e"],
+        live="#3fb950",
     ),
     "light": dict(
         bg="#ffffff", panel="#ffffff", bar="#f6f8fa", card="#fbfcfd", border="#d0d7de",
@@ -62,8 +65,8 @@ THEMES = {
         levels=["#eff1f3", "#e3d6fb", "#c3a6f5", "#945eef", "#5a2fb0"],
         iso_top="#b392f0", iso_left="#8250df", iso_right="#5a32a3",
         grid="#e6e8eb", chip="#f6f8fa",
-        tier={"S": ("#cf222e", "#ffebe9"), "A": ("#bc4c00", "#fff1e5"), "B": ("#9a6700", "#fff8c5"), "-": ("#59636e", "#f6f8fa")},
         lang=["#8250df", "#0969da", "#1a7f37", "#bc4c00", "#8c959f"],
+        live="#1a7f37",
     ),
 }
 
@@ -288,60 +291,209 @@ def header_svg(theme, stats, portrait):
     return "\n".join(p)
 
 
-# ------------------------------------------------------------------ tier list
-PROJECTS = [
-    # slug, tier, name, description, link label, href
-    ("currents", "S", "Currents", "Browser GPU shader studio for photos and video, 96 real-time effects", "currentslab.app", "https://currentslab.app"),
-    ("minemusic", "A", "Mine Music", "Open-source Flutter music streaming app for Android", "github.com/KESPREME/MineMusic", "https://github.com/KESPREME/MineMusic"),
-    ("lineageguard", "A", "LineageGuard", "Research on predicting tuberculosis drug resistance from variant data", "github.com/KESPREME/lineageguard", "https://github.com/KESPREME/lineageguard"),
-    ("alertfront", "B", "AlertFront", "Community hazard reporting map, 8th place of 200+ teams", None, None),
-    ("quantdesk", "-", "Quant trading desk", "Paper-trading research desk", "", None),
+# ------------------------------------------------------------------ projects
+HALF_W, HALF_H = 432, 286
+FEATURED_H = 308
+FRAME_PATH = os.path.join(ASSETS, "currents-frame.jpg")
+
+PROJECT_CARDS = [
+    # slug, name, lines, tags, cue, href
+    ("minemusic", "Mine Music",
+     ["Open-source Android music streaming app", "Gapless playback, AutoMix, offline downloads"],
+     ["Flutter", "Dart", "GPLv3"],
+     "GitHub",
+     "https://github.com/KESPREME/MineMusic"),
+    ("lineageguard", "LineageGuard",
+     ["Research on predicting tuberculosis", "drug resistance from variant data"],
+     ["Python", "LightGBM", "ESM-2", "AlphaFold2"],
+     "GitHub",
+     "https://github.com/KESPREME/lineageguard"),
+    ("alertfront", "AlertFront",
+     ["Community hazard reporting map"],
+     ["Next.js", "Supabase", "Leaflet"],
+     "8th of 200+ teams",
+     None),
+    ("quantdesk", "Quant trading desk",
+     ["Paper-trading research desk"],
+     ["Python"],
+     "Paper trading",
+     None),
 ]
 
 
-def tier_title_svg(theme):
+def motion_style():
+    return """<style>
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .bar { transform-box: fill-box; transform-origin: center bottom; animation: eq 1.6s ease-in-out infinite; }
+    .shim { animation: shim 7s ease-in-out infinite; }
+    .drift { animation: drift 9s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: .45 } 50% { opacity: 1 } }
+    @keyframes eq { 0%, 100% { transform: scaleY(.55) } 50% { transform: scaleY(1) } }
+    @keyframes shim { 0%, 100% { opacity: 1 } 50% { opacity: .86 } }
+    @keyframes drift { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-3px) } }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .bar, .shim, .drift { animation: none }
+    }
+    </style>"""
+
+
+def chip_row(p, t, x, y, labels, max_x):
+    for lab in labels:
+        w = len(lab) * 7.15 + 18
+        if x + w > max_x:
+            break
+        p.append(f'<rect x="{x:.1f}" y="{y-14}" width="{w:.1f}" height="24" rx="7" fill="{t["chip"]}" stroke="{t["border"]}"/>')
+        p.append(text(x + 9, y + 3, lab, 11.5, t["text"]))
+        x += w + 7
+    return x
+
+
+def frame_data_uri():
+    raw = open(FRAME_PATH, "rb").read()
+    return "data:image/jpeg;base64," + base64.b64encode(raw).decode("ascii")
+
+
+def featured_currents_svg(theme):
     t = THEMES[theme]
-    Hh = 44
-    p = [svg_open(W, Hh, "my project tier list", "Section heading.")]
-    p.append(text(2, 29, "my project tier list", 20, t["text"], weight="700"))
-    p.append(f'<line x1="232" y1="23" x2="{W}" y2="23" stroke="{t["border"]}"/>')
-    # small tier chips at the right end as decoration
-    x = W - 3 * 26
-    for k in ("S", "A", "B"):
-        fg, bg = t["tier"][k]
-        p.append(f'<rect x="{x}" y="10" width="22" height="22" rx="5" fill="{bg}" stroke="{fg}" stroke-opacity=".6"/>')
-        p.append(text(x + 11, 26, k, 12, fg, weight="700", anchor="middle"))
-        x += 26
+    Hh = FEATURED_H
+    p = [svg_open(W, Hh, "Currents: live browser GPU shader studio for photos and video",
+                  "Featured project card with a still from the Currents launch film.")]
+    p.append(motion_style())
+    p.append(f'<rect x="0.5" y="0.5" width="{W-1}" height="{Hh-1}" rx="12" fill="{t["card"]}" stroke="{t["border"]}"/>')
+    img_w = 404
+    p.append(f'<defs><clipPath id="feat"><rect x="0.5" y="0.5" width="{W-1}" height="{Hh-1}" rx="12"/></clipPath>'
+             f'<clipPath id="shot"><rect x="0" y="0" width="{img_w}" height="{Hh}"/></clipPath>'
+             f'<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">'
+             f'<stop offset="0.72" stop-color="{t["card"]}" stop-opacity="0"/>'
+             f'<stop offset="1" stop-color="{t["card"]}" stop-opacity="1"/></linearGradient></defs>')
+    p.append('<g clip-path="url(#feat)">')
+    p.append(f'<g clip-path="url(#shot)" class="shim">'
+             f'<image href="{frame_data_uri()}" x="0" y="0" width="{img_w}" height="{Hh}" '
+             f'preserveAspectRatio="xMidYMid slice"/></g>')
+    p.append(f'<rect x="{img_w-90}" y="0" width="90" height="{Hh}" fill="url(#fade)"/>')
+    p.append(f'<line x1="{img_w}" y1="0" x2="{img_w}" y2="{Hh}" stroke="{t["border"]}"/>')
+    p.append("</g>")
+
+    x = img_w + 28
+    p.append(text(x, 42, "Currents", 26, t["text"], weight="700", font=SANS))
+    p.append(f'<circle class="pulse" cx="{W-118}" cy="36" r="4" fill="{t["live"]}"/>')
+    p.append(text(W - 108, 40, "closed source", 12, t["muted"], font=SANS))
+    p.append(text(x, 70, "Live browser GPU shader studio for photos and video", 13.5, t["muted"], font=SANS))
+    p.append(text(x, 94, "96 real-time effects  ·  audio-reactive  ·  node graph", 12.5, t["faint"]))
+    p.append(text(x, 114, "MP4 / WebM / GIF export  ·  zero uploads", 12.5, t["faint"]))
+    chip_row(p, t, x, 156, ["TypeScript", "React", "WebGPU", "WebGL2"], W - 24)
+    chip_row(p, t, x, 188, ["Cloudflare Workers"], W - 24)
+    p.append(text(x, 268, "currentslab.app", 13, t["accent2"]))
+    p.append(text(W - 28, 268, "Visit site", 12.5, t["accent"], anchor="end", font=SANS))
     p.append("</svg>\n")
     return "\n".join(p)
 
 
-def tier_row_svg(theme, proj, first_of_tier):
+def visual_waveform(p, t, w, h):
+    p.append(f'<rect x="0" y="0" width="{w}" height="{h}" fill="{t["bar"]}"/>')
+    n, gap = 26, 5
+    bw = (w - 48 - (n - 1) * gap) / n
+    base = h - 22
+    heights = [18, 28, 22, 40, 34, 52, 30, 46, 58, 36, 48, 26, 42, 56, 32, 44, 24, 38, 50, 28, 46, 34, 22, 40, 30, 20]
+    for i, ht in enumerate(heights):
+        x = 24 + i * (bw + gap)
+        delay = (i % 7) * 0.12
+        col = t["accent"] if i % 3 else t["accent2"]
+        p.append(f'<rect class="bar" x="{x:.1f}" y="{base-ht:.1f}" width="{bw:.1f}" height="{ht}" rx="2" '
+                 f'fill="{col}" opacity=".9" style="animation-delay:-{delay:.2f}s"/>')
+    p.append(f'<line x1="20" y1="{base+6}" x2="{w-20}" y2="{base+6}" stroke="{t["border"]}"/>')
+
+
+def visual_lineage(p, t, w, h):
+    p.append(f'<rect x="0" y="0" width="{w}" height="{h}" fill="{t["bar"]}"/>')
+    # illustrative tree, not a real phylogeny
+    nodes = [(216, 28), (140, 62), (292, 62), (96, 100), (176, 100), (256, 100), (336, 100)]
+    edges = [(0, 1), (0, 2), (1, 3), (1, 4), (2, 5), (2, 6)]
+    for a, b in edges:
+        x1, y1 = nodes[a]
+        x2, y2 = nodes[b]
+        p.append(f'<path d="M{x1} {y1+8} C{x1} {(y1+y2)/2:.1f} {x2} {(y1+y2)/2:.1f} {x2} {y2-8}" '
+                 f'fill="none" stroke="{t["accent"]}" stroke-width="1.4" opacity=".7"/>')
+    for i, (x, y) in enumerate(nodes):
+        r = 7 if i == 0 else 5.5
+        p.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{t["card"]}" stroke="{t["accent2"]}" stroke-width="1.5"/>')
+    # decorative helix, not sequence data
+    p.append('<g class="drift">')
+    for i in range(11):
+        yy = 22 + i * 9
+        dx = 10 * math.sin(i * 0.7)
+        p.append(f'<circle cx="{48+dx:.1f}" cy="{yy}" r="2.4" fill="{t["accent"]}"/>')
+        p.append(f'<circle cx="{78-dx:.1f}" cy="{yy}" r="2.4" fill="{t["accent2"]}"/>')
+        p.append(f'<line x1="{48+dx:.1f}" y1="{yy}" x2="{78-dx:.1f}" y2="{yy}" stroke="{t["border"]}" stroke-width="1"/>')
+    p.append("</g>")
+
+
+def visual_map(p, t, w, h):
+    p.append(f'<rect x="0" y="0" width="{w}" height="{h}" fill="{t["bar"]}"/>')
+    for x in range(28, w - 16, 36):
+        p.append(f'<line x1="{x}" y1="16" x2="{x}" y2="{h-16}" stroke="{t["grid"]}" stroke-width="1"/>')
+    for y in range(22, h - 12, 28):
+        p.append(f'<line x1="18" y1="{y}" x2="{w-18}" y2="{y}" stroke="{t["grid"]}" stroke-width="1"/>')
+    p.append(f'<path d="M36 92 C90 70 120 108 168 86 C220 62 250 98 304 78 C348 62 372 88 400 74" '
+             f'fill="none" stroke="{t["border"]}" stroke-width="6" stroke-linecap="round"/>')
+    pins = [(118, 58, t["accent"]), (214, 84, t["accent2"]), (318, 50, t["live"])]
+    for x, y, col in pins:
+        p.append(f'<circle class="pulse" cx="{x}" cy="{y}" r="11" fill="{col}" opacity=".18"/>')
+        p.append(f'<path d="M{x} {y+14} C{x-9} {y+2} {x-9} {y-8} {x} {y-12} C{x+9} {y-8} {x+9} {y+2} {x} {y+14} Z" fill="{col}"/>')
+        p.append(f'<circle cx="{x}" cy="{y-4}" r="3.2" fill="{t["card"]}"/>')
+
+
+def visual_candles(p, t, w, h):
+    p.append(f'<rect x="0" y="0" width="{w}" height="{h}" fill="{t["bar"]}"/>')
+    # decorative candles only; no prices, returns, or results
+    candles = [
+        (36, 78, 28, True), (78, 70, 34, False), (120, 62, 30, True), (162, 74, 26, True),
+        (204, 58, 38, False), (246, 66, 24, True), (288, 52, 36, False), (330, 60, 28, True),
+        (372, 48, 32, False),
+    ]
+    p.append(f'<line x1="24" y1="{h-22}" x2="{w-24}" y2="{h-22}" stroke="{t["border"]}"/>')
+    for x, top, body, up in candles:
+        col = t["live"] if up else "#f85149" if theme_is_dark(t) else "#cf222e"
+        wick_top = top - 10
+        wick_bot = top + body + 10
+        p.append(f'<line x1="{x+7}" y1="{wick_top}" x2="{x+7}" y2="{wick_bot}" stroke="{col}" stroke-width="1.4"/>')
+        p.append(f'<rect class="drift" x="{x}" y="{top}" width="14" height="{body}" rx="2" fill="{col}" opacity=".88"/>')
+
+
+def theme_is_dark(t):
+    return t["bg"] == "#0d1117"
+
+
+def project_card_svg(theme, card):
     t = THEMES[theme]
-    slug, tier, name, desc, link, href = proj
-    Hh = 84
-    gap = 8  # transparent gap under each row
-    p = [svg_open(W, Hh, f"{name}: {desc}", f"Tier {tier if tier != '-' else 'unranked'} project.")]
-    bh = Hh - gap
-    lw = 92
-    fg, bg = t["tier"][tier]
-    p.append(f'<rect x="0.5" y="0.5" width="{W-1}" height="{bh-1}" rx="10" fill="{t["card"]}" stroke="{t["border"]}"/>')
-    # tier block
-    p.append(f'<defs><clipPath id="rc"><rect x="0.5" y="0.5" width="{W-1}" height="{bh-1}" rx="10"/></clipPath></defs>')
-    p.append(f'<g clip-path="url(#rc)"><rect x="0" y="0" width="{lw}" height="{bh}" fill="{bg}"/>'
-             f'<rect x="0" y="0" width="5" height="{bh}" fill="{fg}"/></g>')
-    p.append(f'<line x1="{lw}" y1="0" x2="{lw}" y2="{bh}" stroke="{t["border"]}"/>')
-    label = tier if tier != "-" else "·"
-    if first_of_tier or tier == "-":
-        p.append(text(lw / 2 + 2, bh / 2 + 13, label, 36, fg, weight="800", anchor="middle", font=SANS))
-    tx = lw + 24
-    p.append(text(tx, bh / 2 - 5, name, 18, t["text"], weight="700", font=SANS))
-    p.append(text(tx, bh / 2 + 18, desc, 13, t["muted"]))
-    if link:
-        col = t["accent2"] if href else t["faint"]
-        p.append(text(W - 24, bh / 2 - 4, link, 12.5, col, anchor="end"))
+    slug, name, lines, tags, cue, href = card
+    Hh = HALF_H
+    vis_h = 128
+    p = [svg_open(HALF_W, Hh, f"{name}: {lines[0]}", "Project card with an illustrative visual.")]
+    p.append(motion_style())
+    p.append(f'<rect x="0.5" y="0.5" width="{HALF_W-1}" height="{Hh-1}" rx="12" fill="{t["card"]}" stroke="{t["border"]}"/>')
+    p.append(f'<defs><clipPath id="card"><rect x="0.5" y="0.5" width="{HALF_W-1}" height="{Hh-1}" rx="12"/></clipPath>'
+             f'<clipPath id="vis"><rect x="0" y="0" width="{HALF_W}" height="{vis_h}"/></clipPath></defs>')
+    p.append('<g clip-path="url(#card)"><g clip-path="url(#vis)">')
+    {"minemusic": visual_waveform, "lineageguard": visual_lineage, "alertfront": visual_map, "quantdesk": visual_candles}[slug](p, t, HALF_W, vis_h)
+    p.append("</g>")
+    p.append(f'<line x1="0" y1="{vis_h}" x2="{HALF_W}" y2="{vis_h}" stroke="{t["border"]}"/>')
+    p.append("</g>")
+    p.append(text(22, vis_h + 32, name, 18, t["text"], weight="700", font=SANS))
+    yy = vis_h + 54
+    for line in lines:
+        p.append(text(22, yy, line, 12.5, t["muted"], font=SANS))
+        yy += 18
+    chip_row(p, t, 22, Hh - 28, tags, HALF_W - 100)
+    cue_col = t["accent2"] if href else t["faint"]
+    p.append(text(HALF_W - 20, Hh - 25, cue, 11.5, cue_col, anchor="end", font=SANS))
     p.append("</svg>\n")
     return "\n".join(p)
+
+
+def clear_stale_project_assets():
+    for path in glob.glob(os.path.join(ASSETS, "tier-*.svg")):
+        os.remove(path)
 
 
 # ------------------------------------------------------------------ contributions
@@ -556,15 +708,22 @@ def picture_inline(name, alt, width="100%"):
 
 def readme():
     b = [picture("header", "Nipun Gupta, GitHub profile header"), "",
-         picture("tier-title", "my project tier list"), ""]
-    prev = None
-    for proj in PROJECTS:
-        slug, tier, name, desc, link, href = proj
-        pic = picture(f"tier-{slug}", f"{name}: {desc}")
-        if href:
-            pic = f'<a href="{href}">\n{pic}\n</a>'
-        b += [pic, "<br>"]
-    b += ["", "### Contributions", "",
+         "### Projects", "",
+         f'<a href="https://currentslab.app">{picture_inline("project-currents", "Currents: live browser GPU shader studio for photos and video", width="100%")}</a>',
+         "",
+         '<p align="center">']
+    linked = [c for c in PROJECT_CARDS if c[5]]
+    plain = [c for c in PROJECT_CARDS if not c[5]]
+    b.append("".join(
+        f'<a href="{href}">{picture_inline(f"project-{slug}", f"{name}: {" ".join(lines)}", width="49%")}</a>'
+        for slug, name, lines, tags, cue, href in linked
+    ))
+    b.append("<br>")
+    b.append("".join(
+        picture_inline(f"project-{slug}", f"{name}: {" ".join(lines)}", width="49%")
+        for slug, name, lines, tags, cue, href in plain
+    ))
+    b += ["</p>", "", "### Contributions", "",
           picture("contrib", "Contributions in the last year, calendar and isometric weekly equalizer"), "",
           "<sub>Public contributions only. Refreshed daily by a GitHub Action in this repo.</sub>", "",
           "### Stack", "",
@@ -595,16 +754,17 @@ def main():
         note="Public contributions only; private contributions are not included.",
     )
     os.makedirs(ASSETS, exist_ok=True)
+    if not os.path.exists(FRAME_PATH):
+        raise SystemExit(f"missing Currents frame: {FRAME_PATH}")
+    clear_stale_project_assets()
     portrait = halftone(avatar)
     share = language_share(langs)
     for theme in THEMES:
         w = lambda name, s: open(os.path.join(ASSETS, f"{name}-{theme}.svg"), "w").write(s)
         w("header", header_svg(theme, stats, portrait))
-        w("tier-title", tier_title_svg(theme))
-        prev = None
-        for proj in PROJECTS:
-            w(f"tier-{proj[0]}", tier_row_svg(theme, proj, True))
-            prev = proj[1]
+        w("project-currents", featured_currents_svg(theme))
+        for card in PROJECT_CARDS:
+            w(f"project-{card[0]}", project_card_svg(theme, card))
         w("contrib", contrib_svg(theme, days, stats))
         w("stack", stack_svg(theme, share))
         for link in LINKS:

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="286" viewBox="0 0 432 286" role="img" aria-labelledby="t d">
+<title id="t">Quant trading desk: Paper-trading research desk</title>
+<desc id="d">Project card with an illustrative visual.</desc>
+
+<style>
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .bar { transform-box: fill-box; transform-origin: center bottom; animation: eq 1.6s ease-in-out infinite; }
+    .shim { animation: shim 7s ease-in-out infinite; }
+    .drift { animation: drift 9s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: .45 } 50% { opacity: 1 } }
+    @keyframes eq { 0%, 100% { transform: scaleY(.55) } 50% { transform: scaleY(1) } }
+    @keyframes shim { 0%, 100% { opacity: 1 } 50% { opacity: .86 } }
+    @keyframes drift { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-3px) } }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .bar, .shim, .drift { animation: none }
+    }
+    </style>
+<rect x="0.5" y="0.5" width="431" height="285" rx="12" fill="#11161d" stroke="#30363d"/>
+<defs><clipPath id="card"><rect x="0.5" y="0.5" width="431" height="285" rx="12"/></clipPath><clipPath id="vis"><rect x="0" y="0" width="432" height="128"/></clipPath></defs>
+<g clip-path="url(#card)"><g clip-path="url(#vis)">
+<rect x="0" y="0" width="432" height="128" fill="#161b22"/>
+<line x1="24" y1="106" x2="408" y2="106" stroke="#30363d"/>
+<line x1="43" y1="68" x2="43" y2="116" stroke="#3fb950" stroke-width="1.4"/>
+<rect class="drift" x="36" y="78" width="14" height="28" rx="2" fill="#3fb950" opacity=".88"/>
+<line x1="85" y1="60" x2="85" y2="114" stroke="#f85149" stroke-width="1.4"/>
+<rect class="drift" x="78" y="70" width="14" height="34" rx="2" fill="#f85149" opacity=".88"/>
+<line x1="127" y1="52" x2="127" y2="102" stroke="#3fb950" stroke-width="1.4"/>
+<rect class="drift" x="120" y="62" width="14" height="30" rx="2" fill="#3fb950" opacity=".88"/>
+<line x1="169" y1="64" x2="169" y2="110" stroke="#3fb950" stroke-width="1.4"/>
+<rect class="drift" x="162" y="74" width="14" height="26" rx="2" fill="#3fb950" opacity=".88"/>
+<line x1="211" y1="48" x2="211" y2="106" stroke="#f85149" stroke-width="1.4"/>
+<rect class="drift" x="204" y="58" width="14" height="38" rx="2" fill="#f85149" opacity=".88"/>
+<line x1="253" y1="56" x2="253" y2="100" stroke="#3fb950" stroke-width="1.4"/>
+<rect class="drift" x="246" y="66" width="14" height="24" rx="2" fill="#3fb950" opacity=".88"/>
+<line x1="295" y1="42" x2="295" y2="98" stroke="#f85149" stroke-width="1.4"/>
+<rect class="drift" x="288" y="52" width="14" height="36" rx="2" fill="#f85149" opacity=".88"/>
+<line x1="337" y1="50" x2="337" y2="98" stroke="#3fb950" stroke-width="1.4"/>
+<rect class="drift" x="330" y="60" width="14" height="28" rx="2" fill="#3fb950" opacity=".88"/>
+<line x1="379" y1="38" x2="379" y2="90" stroke="#f85149" stroke-width="1.4"/>
+<rect class="drift" x="372" y="48" width="14" height="32" rx="2" fill="#f85149" opacity=".88"/>
+</g>
+<line x1="0" y1="128" x2="432" y2="128" stroke="#30363d"/>
+</g>
+<text x="22" y="160" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="700" xml:space="preserve">Quant trading desk</text>
+<text x="22" y="182" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e" xml:space="preserve">Paper-trading research desk</text>
+<rect x="22.0" y="244" width="60.9" height="24" rx="7" fill="#161b22" stroke="#30363d"/>
+<text x="31" y="261" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="11.5" fill="#e6edf3" xml:space="preserve">Python</text>
+<text x="412" y="261" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6e7681" text-anchor="end" xml:space="preserve">Paper trading</text>
+</svg>

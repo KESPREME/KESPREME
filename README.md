@@ -4,48 +4,15 @@
   <img src="./assets/header-dark.svg" alt="Nipun Gupta, GitHub profile header" width="100%">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tier-title-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/tier-title-light.svg">
-  <img src="./assets/tier-title-dark.svg" alt="my project tier list" width="100%">
-</picture>
+### Projects
 
-<a href="https://currentslab.app">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tier-currents-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/tier-currents-light.svg">
-  <img src="./assets/tier-currents-dark.svg" alt="Currents: Browser GPU shader studio for photos and video, 96 real-time effects" width="100%">
-</picture>
-</a>
+<a href="https://currentslab.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-currents-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-currents-light.svg"><img src="./assets/project-currents-dark.svg" alt="Currents: live browser GPU shader studio for photos and video" width="100%"></picture></a>
+
+<p align="center">
+<a href="https://github.com/KESPREME/MineMusic"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-minemusic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-minemusic-light.svg"><img src="./assets/project-minemusic-dark.svg" alt="Mine Music: Open-source Android music streaming app Gapless playback, AutoMix, offline downloads" width="49%"></picture></a><a href="https://github.com/KESPREME/lineageguard"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-lineageguard-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-lineageguard-light.svg"><img src="./assets/project-lineageguard-dark.svg" alt="LineageGuard: Research on predicting tuberculosis drug resistance from variant data" width="49%"></picture></a>
 <br>
-<a href="https://github.com/KESPREME/MineMusic">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tier-minemusic-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/tier-minemusic-light.svg">
-  <img src="./assets/tier-minemusic-dark.svg" alt="Mine Music: Open-source Flutter music streaming app for Android" width="100%">
-</picture>
-</a>
-<br>
-<a href="https://github.com/KESPREME/lineageguard">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tier-lineageguard-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/tier-lineageguard-light.svg">
-  <img src="./assets/tier-lineageguard-dark.svg" alt="LineageGuard: Research on predicting tuberculosis drug resistance from variant data" width="100%">
-</picture>
-</a>
-<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tier-alertfront-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/tier-alertfront-light.svg">
-  <img src="./assets/tier-alertfront-dark.svg" alt="AlertFront: Community hazard reporting map, 8th place of 200+ teams" width="100%">
-</picture>
-<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tier-quantdesk-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/tier-quantdesk-light.svg">
-  <img src="./assets/tier-quantdesk-dark.svg" alt="Quant trading desk: Paper-trading research desk" width="100%">
-</picture>
-<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-alertfront-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-alertfront-light.svg"><img src="./assets/project-alertfront-dark.svg" alt="AlertFront: Community hazard reporting map" width="49%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-quantdesk-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-quantdesk-light.svg"><img src="./assets/project-quantdesk-dark.svg" alt="Quant trading desk: Paper-trading research desk" width="49%"></picture>
+</p>
 
 ### Contributions
 
