@@ -292,28 +292,30 @@ def header_svg(theme, stats, portrait):
 
 
 # ------------------------------------------------------------------ projects
-HALF_W, HALF_H = 432, 286
+HALF_W, HALF_H = 440, 298
+CARD_W, CARD_H = 424, 286
+GUTTER = 16
 FEATURED_H = 308
 FRAME_PATH = os.path.join(ASSETS, "currents-frame.jpg")
 
 PROJECT_CARDS = [
     # slug, name, lines, tags, cue, href
-    ("minemusic", "Mine Music",
+    ("minemusic", "left", "Mine Music",
      ["Open-source Android music streaming app", "Gapless playback, AutoMix, offline downloads"],
      ["Flutter", "Dart", "GPLv3"],
      "GitHub",
      "https://github.com/KESPREME/MineMusic"),
-    ("lineageguard", "LineageGuard",
+    ("lineageguard", "right", "LineageGuard",
      ["Research on predicting tuberculosis", "drug resistance from variant data"],
      ["Python", "LightGBM", "ESM-2", "AlphaFold2"],
      "GitHub",
      "https://github.com/KESPREME/lineageguard"),
-    ("alertfront", "AlertFront",
+    ("alertfront", "left", "AlertFront",
      ["Community hazard reporting map"],
      ["Next.js", "Supabase", "Leaflet"],
      "8th of 200+ teams",
      None),
-    ("quantdesk", "Quant trading desk",
+    ("quantdesk", "right", "Quant trading desk",
      ["Paper-trading research desk"],
      ["Python"],
      "Paper trading",
@@ -466,28 +468,29 @@ def theme_is_dark(t):
 
 def project_card_svg(theme, card):
     t = THEMES[theme]
-    slug, name, lines, tags, cue, href = card
+    slug, side, name, lines, tags, cue, href = card
     Hh = HALF_H
     vis_h = 128
+    ox = 0 if side == "left" else GUTTER
     p = [svg_open(HALF_W, Hh, f"{name}: {lines[0]}", "Project card with an illustrative visual.")]
     p.append(motion_style())
-    p.append(f'<rect x="0.5" y="0.5" width="{HALF_W-1}" height="{Hh-1}" rx="12" fill="{t["card"]}" stroke="{t["border"]}"/>')
-    p.append(f'<defs><clipPath id="card"><rect x="0.5" y="0.5" width="{HALF_W-1}" height="{Hh-1}" rx="12"/></clipPath>'
-             f'<clipPath id="vis"><rect x="0" y="0" width="{HALF_W}" height="{vis_h}"/></clipPath></defs>')
-    p.append('<g clip-path="url(#card)"><g clip-path="url(#vis)">')
-    {"minemusic": visual_waveform, "lineageguard": visual_lineage, "alertfront": visual_map, "quantdesk": visual_candles}[slug](p, t, HALF_W, vis_h)
+    p.append(f'<rect x="{ox+0.5}" y="0.5" width="{CARD_W-1}" height="{CARD_H-1}" rx="12" fill="{t["card"]}" stroke="{t["border"]}"/>')
+    p.append(f'<defs><clipPath id="card"><rect x="{ox+0.5}" y="0.5" width="{CARD_W-1}" height="{CARD_H-1}" rx="12"/></clipPath>'
+             f'<clipPath id="vis"><rect x="{ox}" y="0" width="{CARD_W}" height="{vis_h}"/></clipPath></defs>')
+    p.append(f'<g transform="translate({ox},0)"><g clip-path="url(#card)"><g clip-path="url(#vis)">')
+    {"minemusic": visual_waveform, "lineageguard": visual_lineage, "alertfront": visual_map, "quantdesk": visual_candles}[slug](p, t, CARD_W, vis_h)
     p.append("</g>")
-    p.append(f'<line x1="0" y1="{vis_h}" x2="{HALF_W}" y2="{vis_h}" stroke="{t["border"]}"/>')
+    p.append(f'<line x1="0" y1="{vis_h}" x2="{CARD_W}" y2="{vis_h}" stroke="{t["border"]}"/>')
     p.append("</g>")
     p.append(text(22, vis_h + 32, name, 18, t["text"], weight="700", font=SANS))
     yy = vis_h + 54
     for line in lines:
         p.append(text(22, yy, line, 12.5, t["muted"], font=SANS))
         yy += 18
-    chip_row(p, t, 22, Hh - 28, tags, HALF_W - 100)
+    chip_row(p, t, 22, CARD_H - 28, tags, CARD_W - 100)
     cue_col = t["accent2"] if href else t["faint"]
-    p.append(text(HALF_W - 20, Hh - 25, cue, 11.5, cue_col, anchor="end", font=SANS))
-    p.append("</svg>\n")
+    p.append(text(CARD_W - 20, CARD_H - 25, cue, 11.5, cue_col, anchor="end", font=SANS))
+    p.append("</g></svg>\n")
     return "\n".join(p)
 
 
@@ -711,17 +714,17 @@ def readme():
          "### Projects", "",
          f'<a href="https://currentslab.app">{picture_inline("project-currents", "Currents: live browser GPU shader studio for photos and video", width="100%")}</a>',
          "",
-         '<p align="center">']
-    linked = [c for c in PROJECT_CARDS if c[5]]
-    plain = [c for c in PROJECT_CARDS if not c[5]]
+         '<p>']
+    linked = [c for c in PROJECT_CARDS if c[6]]
+    plain = [c for c in PROJECT_CARDS if not c[6]]
     b.append("".join(
-        f'<a href="{href}">{picture_inline(f"project-{slug}", f"{name}: {" ".join(lines)}", width="49%")}</a>'
-        for slug, name, lines, tags, cue, href in linked
+        f'<a href="{href}">{picture_inline(f"project-{slug}", f"{name}: {" ".join(lines)}", width="50%")}</a>'
+        for slug, side, name, lines, tags, cue, href in linked
     ))
     b.append("<br>")
     b.append("".join(
-        picture_inline(f"project-{slug}", f"{name}: {" ".join(lines)}", width="49%")
-        for slug, name, lines, tags, cue, href in plain
+        picture_inline(f"project-{slug}", f"{name}: {" ".join(lines)}", width="50%")
+        for slug, side, name, lines, tags, cue, href in plain
     ))
     b += ["</p>", "", "### Contributions", "",
           picture("contrib", "Contributions in the last year, calendar and isometric weekly equalizer"), "",

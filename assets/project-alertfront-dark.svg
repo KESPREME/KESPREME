@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="432" height="286" viewBox="0 0 432 286" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="298" viewBox="0 0 440 298" role="img" aria-labelledby="t d">
 <title id="t">AlertFront: Community hazard reporting map</title>
 <desc id="d">Project card with an illustrative visual.</desc>
 
@@ -15,10 +15,10 @@
       .pulse, .bar, .shim, .drift { animation: none }
     }
     </style>
-<rect x="0.5" y="0.5" width="431" height="285" rx="12" fill="#11161d" stroke="#30363d"/>
-<defs><clipPath id="card"><rect x="0.5" y="0.5" width="431" height="285" rx="12"/></clipPath><clipPath id="vis"><rect x="0" y="0" width="432" height="128"/></clipPath></defs>
-<g clip-path="url(#card)"><g clip-path="url(#vis)">
-<rect x="0" y="0" width="432" height="128" fill="#161b22"/>
+<rect x="0.5" y="0.5" width="423" height="285" rx="12" fill="#11161d" stroke="#30363d"/>
+<defs><clipPath id="card"><rect x="0.5" y="0.5" width="423" height="285" rx="12"/></clipPath><clipPath id="vis"><rect x="0" y="0" width="424" height="128"/></clipPath></defs>
+<g transform="translate(0,0)"><g clip-path="url(#card)"><g clip-path="url(#vis)">
+<rect x="0" y="0" width="424" height="128" fill="#161b22"/>
 <line x1="28" y1="16" x2="28" y2="112" stroke="#21262d" stroke-width="1"/>
 <line x1="64" y1="16" x2="64" y2="112" stroke="#21262d" stroke-width="1"/>
 <line x1="100" y1="16" x2="100" y2="112" stroke="#21262d" stroke-width="1"/>
@@ -30,10 +30,10 @@
 <line x1="316" y1="16" x2="316" y2="112" stroke="#21262d" stroke-width="1"/>
 <line x1="352" y1="16" x2="352" y2="112" stroke="#21262d" stroke-width="1"/>
 <line x1="388" y1="16" x2="388" y2="112" stroke="#21262d" stroke-width="1"/>
-<line x1="18" y1="22" x2="414" y2="22" stroke="#21262d" stroke-width="1"/>
-<line x1="18" y1="50" x2="414" y2="50" stroke="#21262d" stroke-width="1"/>
-<line x1="18" y1="78" x2="414" y2="78" stroke="#21262d" stroke-width="1"/>
-<line x1="18" y1="106" x2="414" y2="106" stroke="#21262d" stroke-width="1"/>
+<line x1="18" y1="22" x2="406" y2="22" stroke="#21262d" stroke-width="1"/>
+<line x1="18" y1="50" x2="406" y2="50" stroke="#21262d" stroke-width="1"/>
+<line x1="18" y1="78" x2="406" y2="78" stroke="#21262d" stroke-width="1"/>
+<line x1="18" y1="106" x2="406" y2="106" stroke="#21262d" stroke-width="1"/>
 <path d="M36 92 C90 70 120 108 168 86 C220 62 250 98 304 78 C348 62 372 88 400 74" fill="none" stroke="#30363d" stroke-width="6" stroke-linecap="round"/>
 <circle class="pulse" cx="118" cy="58" r="11" fill="#a371f7" opacity=".18"/>
 <path d="M118 72 C109 60 109 50 118 46 C127 50 127 60 118 72 Z" fill="#a371f7"/>
@@ -45,7 +45,7 @@
 <path d="M318 64 C309 52 309 42 318 38 C327 42 327 52 318 64 Z" fill="#3fb950"/>
 <circle cx="318" cy="46" r="3.2" fill="#11161d"/>
 </g>
-<line x1="0" y1="128" x2="432" y2="128" stroke="#30363d"/>
+<line x1="0" y1="128" x2="424" y2="128" stroke="#30363d"/>
 </g>
 <text x="22" y="160" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="700" xml:space="preserve">AlertFront</text>
 <text x="22" y="182" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e" xml:space="preserve">Community hazard reporting map</text>
@@ -55,5 +55,5 @@
 <text x="106.1" y="261" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="11.5" fill="#e6edf3" xml:space="preserve">Supabase</text>
 <rect x="179.2" y="244" width="68.1" height="24" rx="7" fill="#161b22" stroke="#30363d"/>
 <text x="188.2" y="261" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="11.5" fill="#e6edf3" xml:space="preserve">Leaflet</text>
-<text x="412" y="261" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6e7681" text-anchor="end" xml:space="preserve">8th of 200+ teams</text>
-</svg>
+<text x="404" y="261" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6e7681" text-anchor="end" xml:space="preserve">8th of 200+ teams</text>
+</g></svg>
