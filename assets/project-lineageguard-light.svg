@@ -16,7 +16,7 @@
     }
     </style>
 <rect x="16.5" y="0.5" width="423" height="285" rx="12" fill="#fbfcfd" stroke="#d0d7de"/>
-<defs><clipPath id="card"><rect x="16.5" y="0.5" width="423" height="285" rx="12"/></clipPath><clipPath id="vis"><rect x="16" y="0" width="424" height="128"/></clipPath></defs>
+<defs><clipPath id="card"><rect x="0.5" y="0.5" width="423" height="285" rx="12"/></clipPath><clipPath id="vis"><rect x="0" y="0" width="424" height="128"/></clipPath></defs>
 <g transform="translate(16,0)"><g clip-path="url(#card)"><g clip-path="url(#vis)">
 <rect x="0" y="0" width="424" height="128" fill="#f6f8fa"/>
 <path d="M216 36 C216 45.0 140 45.0 140 54" fill="none" stroke="#8250df" stroke-width="1.4" opacity=".7"/>

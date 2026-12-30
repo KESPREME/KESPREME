@@ -475,8 +475,9 @@ def project_card_svg(theme, card):
     p = [svg_open(HALF_W, Hh, f"{name}: {lines[0]}", "Project card with an illustrative visual.")]
     p.append(motion_style())
     p.append(f'<rect x="{ox+0.5}" y="0.5" width="{CARD_W-1}" height="{CARD_H-1}" rx="12" fill="{t["card"]}" stroke="{t["border"]}"/>')
-    p.append(f'<defs><clipPath id="card"><rect x="{ox+0.5}" y="0.5" width="{CARD_W-1}" height="{CARD_H-1}" rx="12"/></clipPath>'
-             f'<clipPath id="vis"><rect x="{ox}" y="0" width="{CARD_W}" height="{vis_h}"/></clipPath></defs>')
+    # Clip paths are referenced inside the translated group, so keep them in local coordinates.
+    p.append(f'<defs><clipPath id="card"><rect x="0.5" y="0.5" width="{CARD_W-1}" height="{CARD_H-1}" rx="12"/></clipPath>'
+             f'<clipPath id="vis"><rect x="0" y="0" width="{CARD_W}" height="{vis_h}"/></clipPath></defs>')
     p.append(f'<g transform="translate({ox},0)"><g clip-path="url(#card)"><g clip-path="url(#vis)">')
     {"minemusic": visual_waveform, "lineageguard": visual_lineage, "alertfront": visual_map, "quantdesk": visual_candles}[slug](p, t, CARD_W, vis_h)
     p.append("</g>")
