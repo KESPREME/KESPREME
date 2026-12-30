@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" role="img" aria-labelledby="t d">
+<title id="t">Stack and languages</title>
+<desc id="d">Share of code by language across public repositories, and the stack.</desc>
+
+<rect x="0.5" y="0.5" width="879" height="249" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<text x="26" y="36" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="13" fill="#8250df" font-weight="600" xml:space="preserve">code by language</text>
+<text x="854" y="36" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="11.5" fill="#6e7781" text-anchor="end" xml:space="preserve">by bytes in public repositories, forks excluded</text>
+<defs><clipPath id="lb"><rect x="26" y="50" width="828" height="14" rx="7"/></clipPath></defs>
+<rect clip-path="url(#lb)" x="26.0" y="50" width="460.7" height="14" fill="#8250df"/>
+<rect clip-path="url(#lb)" x="486.7" y="50" width="182.7" height="14" fill="#0969da"/>
+<rect clip-path="url(#lb)" x="669.4" y="50" width="109.6" height="14" fill="#1a7f37"/>
+<rect clip-path="url(#lb)" x="779.0" y="50" width="28.3" height="14" fill="#bc4c00"/>
+<rect clip-path="url(#lb)" x="807.3" y="50" width="46.7" height="14" fill="#8c959f"/>
+<circle cx="31" cy="84" r="5" fill="#8250df"/>
+<text x="42" y="88" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="12.5" fill="#1f2328" xml:space="preserve">Dart 55.6%</text>
+<circle cx="149.0" cy="84" r="5" fill="#0969da"/>
+<text x="160.0" y="88" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="12.5" fill="#1f2328" xml:space="preserve">Python 22.1%</text>
+<circle cx="282.2" cy="84" r="5" fill="#1a7f37"/>
+<text x="293.2" y="88" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="12.5" fill="#1f2328" xml:space="preserve">TypeScript 13.2%</text>
+<circle cx="445.79999999999995" cy="84" r="5" fill="#bc4c00"/>
+<text x="456.8" y="88" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="12.5" fill="#1f2328" xml:space="preserve">TeX 3.4%</text>
+<circle cx="548.5999999999999" cy="84" r="5" fill="#8c959f"/>
+<text x="559.6" y="88" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="12.5" fill="#1f2328" xml:space="preserve">other 5.6%</text>
+<line x1="26" y1="108" x2="854" y2="108" stroke="#e6e8eb"/>
+<text x="26" y="145" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="13" fill="#8250df" font-weight="600" xml:space="preserve">languages</text>
+<rect x="160.0" y="126" width="71.6" height="28" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="169.0" y="137" width="6" height="6" rx="1.5" fill="#8250df" opacity=".85"/>
+<text x="181" y="144.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="13" fill="#1f2328" xml:space="preserve">Python</text>
+<rect x="241.6" y="126" width="56.4" height="28" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="250.6" y="137" width="6" height="6" rx="1.5" fill="#8250df" opacity=".85"/>
+<text x="262.6" y="144.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="13" fill="#1f2328" xml:space="preserve">Dart</text>
+<rect x="308.0" y="126" width="102.0" height="28" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="317.0" y="137" width="6" height="6" rx="1.5" fill="#8250df" opacity=".85"/>
+<text x="329.0" y="144.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="13" fill="#1f2328" xml:space="preserve">TypeScript</text>
+<rect x="420.0" y="126" width="102.0" height="28" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="429.0" y="137" width="6" height="6" rx="1.5" fill="#8250df" opacity=".85"/>
+<text x="441.0" y="144.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="13" fill="#1f2328" xml:space="preserve">JavaScript</text>
+<text x="26" y="183" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="13" fill="#8250df" font-weight="600" xml:space="preserve">building with</text>
+<rect x="160.0" y="164" width="79.2" height="28" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="169.0" y="175" width="6" height="6" rx="1.5" fill="#8250df" opacity=".85"/>
+<text x="181" y="182.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="13" fill="#1f2328" xml:space="preserve">Flutter</text>
+<rect x="249.2" y="164" width="64.0" height="28" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="258.2" y="175" width="6" height="6" rx="1.5" fill="#8250df" opacity=".85"/>
+<text x="270.2" y="182.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="13" fill="#1f2328" xml:space="preserve">React</text>
+<rect x="323.2" y="164" width="124.8" height="28" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="332.2" y="175" width="6" height="6" rx="1.5" fill="#8250df" opacity=".85"/>
+<text x="344.2" y="182.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="13" fill="#1f2328" xml:space="preserve">WebGPU / WGSL</text>
+<rect x="458.0" y="164" width="124.8" height="28" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="467.0" y="175" width="6" height="6" rx="1.5" fill="#8250df" opacity=".85"/>
+<text x="479.0" y="182.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="13" fill="#1f2328" xml:space="preserve">WebGL2 / GLSL</text>
+<text x="26" y="221" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="13" fill="#8250df" font-weight="600" xml:space="preserve">tools</text>
+<rect x="160.0" y="202" width="48.8" height="28" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="169.0" y="213" width="6" height="6" rx="1.5" fill="#8250df" opacity=".85"/>
+<text x="181" y="220.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="13" fill="#1f2328" xml:space="preserve">Git</text>
+<rect x="218.8" y="202" width="109.6" height="28" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="227.8" y="213" width="6" height="6" rx="1.5" fill="#8250df" opacity=".85"/>
+<text x="239.8" y="220.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="13" fill="#1f2328" xml:space="preserve">Linux (WSL)</text>
+<rect x="338.4" y="202" width="71.6" height="28" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="347.4" y="213" width="6" height="6" rx="1.5" fill="#8250df" opacity=".85"/>
+<text x="359.4" y="220.5" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="13" fill="#1f2328" xml:space="preserve">Docker</text>
+</svg>

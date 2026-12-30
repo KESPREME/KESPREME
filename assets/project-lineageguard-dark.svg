@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="298" viewBox="0 0 440 298" role="img" aria-labelledby="t d">
+<title id="t">LineageGuard: Research on predicting tuberculosis</title>
+<desc id="d">Project card with an illustrative visual.</desc>
+
+<style>
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .bar { transform-box: fill-box; transform-origin: center bottom; animation: eq 1.6s ease-in-out infinite; }
+    .shim { animation: shim 7s ease-in-out infinite; }
+    .drift { animation: drift 9s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: .45 } 50% { opacity: 1 } }
+    @keyframes eq { 0%, 100% { transform: scaleY(.55) } 50% { transform: scaleY(1) } }
+    @keyframes shim { 0%, 100% { opacity: 1 } 50% { opacity: .86 } }
+    @keyframes drift { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-3px) } }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .bar, .shim, .drift { animation: none }
+    }
+    </style>
+<rect x="16.5" y="0.5" width="423" height="285" rx="12" fill="#11161d" stroke="#30363d"/>
+<defs><clipPath id="card"><rect x="0.5" y="0.5" width="423" height="285" rx="12"/></clipPath><clipPath id="vis"><rect x="0" y="0" width="424" height="128"/></clipPath></defs>
+<g transform="translate(16,0)"><g clip-path="url(#card)"><g clip-path="url(#vis)">
+<rect x="0" y="0" width="424" height="128" fill="#161b22"/>
+<path d="M216 36 C216 45.0 140 45.0 140 54" fill="none" stroke="#a371f7" stroke-width="1.4" opacity=".7"/>
+<path d="M216 36 C216 45.0 292 45.0 292 54" fill="none" stroke="#a371f7" stroke-width="1.4" opacity=".7"/>
+<path d="M140 70 C140 81.0 96 81.0 96 92" fill="none" stroke="#a371f7" stroke-width="1.4" opacity=".7"/>
+<path d="M140 70 C140 81.0 176 81.0 176 92" fill="none" stroke="#a371f7" stroke-width="1.4" opacity=".7"/>
+<path d="M292 70 C292 81.0 256 81.0 256 92" fill="none" stroke="#a371f7" stroke-width="1.4" opacity=".7"/>
+<path d="M292 70 C292 81.0 336 81.0 336 92" fill="none" stroke="#a371f7" stroke-width="1.4" opacity=".7"/>
+<circle cx="216" cy="28" r="7" fill="#11161d" stroke="#d2a8ff" stroke-width="1.5"/>
+<circle cx="140" cy="62" r="5.5" fill="#11161d" stroke="#d2a8ff" stroke-width="1.5"/>
+<circle cx="292" cy="62" r="5.5" fill="#11161d" stroke="#d2a8ff" stroke-width="1.5"/>
+<circle cx="96" cy="100" r="5.5" fill="#11161d" stroke="#d2a8ff" stroke-width="1.5"/>
+<circle cx="176" cy="100" r="5.5" fill="#11161d" stroke="#d2a8ff" stroke-width="1.5"/>
+<circle cx="256" cy="100" r="5.5" fill="#11161d" stroke="#d2a8ff" stroke-width="1.5"/>
+<circle cx="336" cy="100" r="5.5" fill="#11161d" stroke="#d2a8ff" stroke-width="1.5"/>
+<g class="drift">
+<circle cx="48.0" cy="22" r="2.4" fill="#a371f7"/>
+<circle cx="78.0" cy="22" r="2.4" fill="#d2a8ff"/>
+<line x1="48.0" y1="22" x2="78.0" y2="22" stroke="#30363d" stroke-width="1"/>
+<circle cx="54.4" cy="31" r="2.4" fill="#a371f7"/>
+<circle cx="71.6" cy="31" r="2.4" fill="#d2a8ff"/>
+<line x1="54.4" y1="31" x2="71.6" y2="31" stroke="#30363d" stroke-width="1"/>
+<circle cx="57.9" cy="40" r="2.4" fill="#a371f7"/>
+<circle cx="68.1" cy="40" r="2.4" fill="#d2a8ff"/>
+<line x1="57.9" y1="40" x2="68.1" y2="40" stroke="#30363d" stroke-width="1"/>
+<circle cx="56.6" cy="49" r="2.4" fill="#a371f7"/>
+<circle cx="69.4" cy="49" r="2.4" fill="#d2a8ff"/>
+<line x1="56.6" y1="49" x2="69.4" y2="49" stroke="#30363d" stroke-width="1"/>
+<circle cx="51.3" cy="58" r="2.4" fill="#a371f7"/>
+<circle cx="74.7" cy="58" r="2.4" fill="#d2a8ff"/>
+<line x1="51.3" y1="58" x2="74.7" y2="58" stroke="#30363d" stroke-width="1"/>
+<circle cx="44.5" cy="67" r="2.4" fill="#a371f7"/>
+<circle cx="81.5" cy="67" r="2.4" fill="#d2a8ff"/>
+<line x1="44.5" y1="67" x2="81.5" y2="67" stroke="#30363d" stroke-width="1"/>
+<circle cx="39.3" cy="76" r="2.4" fill="#a371f7"/>
+<circle cx="86.7" cy="76" r="2.4" fill="#d2a8ff"/>
+<line x1="39.3" y1="76" x2="86.7" y2="76" stroke="#30363d" stroke-width="1"/>
+<circle cx="38.2" cy="85" r="2.4" fill="#a371f7"/>
+<circle cx="87.8" cy="85" r="2.4" fill="#d2a8ff"/>
+<line x1="38.2" y1="85" x2="87.8" y2="85" stroke="#30363d" stroke-width="1"/>
+<circle cx="41.7" cy="94" r="2.4" fill="#a371f7"/>
+<circle cx="84.3" cy="94" r="2.4" fill="#d2a8ff"/>
+<line x1="41.7" y1="94" x2="84.3" y2="94" stroke="#30363d" stroke-width="1"/>
+<circle cx="48.2" cy="103" r="2.4" fill="#a371f7"/>
+<circle cx="77.8" cy="103" r="2.4" fill="#d2a8ff"/>
+<line x1="48.2" y1="103" x2="77.8" y2="103" stroke="#30363d" stroke-width="1"/>
+<circle cx="54.6" cy="112" r="2.4" fill="#a371f7"/>
+<circle cx="71.4" cy="112" r="2.4" fill="#d2a8ff"/>
+<line x1="54.6" y1="112" x2="71.4" y2="112" stroke="#30363d" stroke-width="1"/>
+</g>
+</g>
+<line x1="0" y1="128" x2="424" y2="128" stroke="#30363d"/>
+</g>
+<text x="22" y="160" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="700" xml:space="preserve">LineageGuard</text>
+<text x="22" y="182" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e" xml:space="preserve">Research on predicting tuberculosis</text>
+<text x="22" y="200" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e" xml:space="preserve">drug resistance from variant data</text>
+<rect x="22.0" y="244" width="60.9" height="24" rx="7" fill="#161b22" stroke="#30363d"/>
+<text x="31" y="261" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="11.5" fill="#e6edf3" xml:space="preserve">Python</text>
+<rect x="89.9" y="244" width="75.2" height="24" rx="7" fill="#161b22" stroke="#30363d"/>
+<text x="98.9" y="261" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="11.5" fill="#e6edf3" xml:space="preserve">LightGBM</text>
+<rect x="172.1" y="244" width="53.8" height="24" rx="7" fill="#161b22" stroke="#30363d"/>
+<text x="181.1" y="261" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="11.5" fill="#e6edf3" xml:space="preserve">ESM-2</text>
+<rect x="232.9" y="244" width="89.5" height="24" rx="7" fill="#161b22" stroke="#30363d"/>
+<text x="241.9" y="261" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="11.5" fill="#e6edf3" xml:space="preserve">AlphaFold2</text>
+<text x="404" y="261" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#d2a8ff" text-anchor="end" xml:space="preserve">GitHub</text>
+</g></svg>
