@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" role="img" aria-labelledby="t d">
-<title id="t">549 contributions in the last year</title>
+<title id="t">551 contributions in the last year</title>
 <desc id="d">Contribution calendar for the last year above weekly totals drawn as animated isometric bars.</desc>
 
 <style>
@@ -10,7 +10,7 @@
     @media (prefers-reduced-motion: reduce) { .bar, .ph { animation: none } .ph { opacity: 0 } }
     </style>
 <rect x="0.5" y="0.5" width="879" height="469" rx="12" fill="#ffffff" stroke="#d0d7de"/>
-<text x="26" y="36" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="22" fill="#1f2328" font-weight="700" xml:space="preserve">549</text>
+<text x="26" y="36" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="22" fill="#1f2328" font-weight="700" xml:space="preserve">551</text>
 <text x="73" y="36" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="14" fill="#59636e" xml:space="preserve">contributions in the last year</text>
 <text x="854" y="36" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="12" fill="#6e7781" text-anchor="end" xml:space="preserve">2025-12-28  to  2026-12-30</text>
 <line x1="0.5" y1="54" x2="879.5" y2="54" stroke="#d0d7de"/>
@@ -395,7 +395,7 @@
 <rect x="828.4" y="84.0" width="11.5" height="11.5" rx="2.2" fill="#e3d6fb"><title>2 on 2026-12-27</title></rect>
 <rect x="828.4" y="98.7" width="11.5" height="11.5" rx="2.2" fill="#c3a6f5"><title>9 on 2026-12-28</title></rect>
 <rect x="828.4" y="113.4" width="11.5" height="11.5" rx="2.2" fill="#eff1f3" stroke="#d0d7de" stroke-width="0.6"><title>0 on 2026-12-29</title></rect>
-<rect x="828.4" y="128.1" width="11.5" height="11.5" rx="2.2" fill="#eff1f3" stroke="#d0d7de" stroke-width="0.6"><title>0 on 2026-12-30</title></rect>
+<rect x="828.4" y="128.1" width="11.5" height="11.5" rx="2.2" fill="#e3d6fb"><title>2 on 2026-12-30</title></rect>
 <line x1="26" y1="201.7" x2="854" y2="201.7" stroke="#e6e8eb"/>
 <text x="26" y="223.7" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="12" fill="#6e7781" xml:space="preserve">weekly totals</text>
 <polygon points="34.7,408.0 839.7,408.0 846.7,404.0 41.7,404.0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.6"/>
@@ -451,9 +451,9 @@
 <polygon points="775.9,408.0 785.4,408.0 792.4,404.0 782.9,404.0" fill="#e3d6fb" opacity=".55"/>
 <polygon points="790.8,408.0 800.3,408.0 807.3,404.0 797.8,404.0" fill="#e3d6fb" opacity=".55"/>
 <g class="bar" style="--a:-3.0px;animation-duration:3.65s;animation-delay:-2.66s"><polygon points="805.8,358.9 815.3,358.9 815.3,408.0 805.8,408.0" fill="#c3a6f5"/><polygon points="815.3,358.9 822.3,354.9 822.3,404.0 815.3,408.0" fill="#e3d6fb"/><polygon points="805.8,358.9 812.8,354.9 822.3,354.9 815.3,358.9" fill="#945eef"/><title>week of 2026-12-20: 17</title></g>
-<g class="bar" style="--a:-2.8px;animation-duration:2.60s;animation-delay:-0.52s"><polygon points="820.8,368.5 830.3,368.5 830.3,408.0 820.8,408.0" fill="#c3a6f5"/><polygon points="830.3,368.5 837.3,364.5 837.3,404.0 830.3,408.0" fill="#e3d6fb"/><polygon points="820.8,368.5 827.8,364.5 837.3,364.5 830.3,368.5" fill="#945eef"/><title>week of 2026-12-27: 11</title></g>
+<g class="bar" style="--a:-2.9px;animation-duration:2.60s;animation-delay:-0.52s"><polygon points="820.8,365.0 830.3,365.0 830.3,408.0 820.8,408.0" fill="#c3a6f5"/><polygon points="830.3,365.0 837.3,361.0 837.3,404.0 830.3,408.0" fill="#e3d6fb"/><polygon points="820.8,365.0 827.8,361.0 837.3,361.0 830.3,365.0" fill="#945eef"/><title>week of 2026-12-27: 13</title></g>
 <g class="ph" style="--span:793.0px"><line x1="39.7" y1="276.0" x2="46.7" y2="272.0" stroke="#6639ba" stroke-width="1.4"/><line x1="39.7" y1="276.0" x2="39.7" y2="412.0" stroke="#6639ba" stroke-width="1.4"/></g>
-<text x="26" y="450" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="11.5" fill="#59636e" xml:space="preserve">75 active days    ·    longest streak 11 days    ·    busiest day 50</text>
+<text x="26" y="450" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="11.5" fill="#59636e" xml:space="preserve">76 active days    ·    longest streak 11 days    ·    busiest day 50</text>
 <text x="720" y="450" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="11" fill="#6e7781" xml:space="preserve">less</text>
 <rect x="750" y="440" width="10" height="10" rx="2" fill="#eff1f3" stroke="#d0d7de" stroke-width="0.6"/>
 <rect x="764" y="440" width="10" height="10" rx="2" fill="#e3d6fb"/>
