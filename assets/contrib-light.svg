@@ -12,7 +12,7 @@
 <rect x="0.5" y="0.5" width="879" height="469" rx="12" fill="#ffffff" stroke="#d0d7de"/>
 <text x="26" y="36" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="22" fill="#1f2328" font-weight="700" xml:space="preserve">551</text>
 <text x="73" y="36" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="14" fill="#59636e" xml:space="preserve">contributions in the last year</text>
-<text x="854" y="36" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="12" fill="#6e7781" text-anchor="end" xml:space="preserve">2025-12-28  to  2026-12-30</text>
+<text x="854" y="36" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="12" fill="#6e7781" text-anchor="end" xml:space="preserve">2025-12-28  to  2026-12-31</text>
 <line x1="0.5" y1="54" x2="879.5" y2="54" stroke="#d0d7de"/>
 <text x="64.0" y="76" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="11" fill="#59636e" xml:space="preserve">Dec</text>
 <text x="137.5" y="76" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="11" fill="#59636e" xml:space="preserve">Feb</text>
@@ -396,6 +396,7 @@
 <rect x="828.4" y="98.7" width="11.5" height="11.5" rx="2.2" fill="#c3a6f5"><title>9 on 2026-12-28</title></rect>
 <rect x="828.4" y="113.4" width="11.5" height="11.5" rx="2.2" fill="#eff1f3" stroke="#d0d7de" stroke-width="0.6"><title>0 on 2026-12-29</title></rect>
 <rect x="828.4" y="128.1" width="11.5" height="11.5" rx="2.2" fill="#e3d6fb"><title>2 on 2026-12-30</title></rect>
+<rect x="828.4" y="142.8" width="11.5" height="11.5" rx="2.2" fill="#eff1f3" stroke="#d0d7de" stroke-width="0.6"><title>0 on 2026-12-31</title></rect>
 <line x1="26" y1="201.7" x2="854" y2="201.7" stroke="#e6e8eb"/>
 <text x="26" y="223.7" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="12" fill="#6e7781" xml:space="preserve">weekly totals</text>
 <polygon points="34.7,408.0 839.7,408.0 846.7,404.0 41.7,404.0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.6"/>
